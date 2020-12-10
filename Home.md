@@ -2,7 +2,7 @@
 
 #### master
 
-This branch contains the example app. Into and overview [video here](https://vimeo.com/489387716)
+This branch contains the example app. Into and overview [video here.](https://vimeo.com/489387716)
 
 #### reactive-forms
 
@@ -10,7 +10,7 @@ This branch adds various bits of reactive UX to the app:
 
 - [Adding live search and filter UX to the course page](https://vimeo.com/489387977)
 - [Adding live search and filter UX to the admin pages](https://vimeo.com/489388059)
-- [Clearing search forms with a reusable Relfex](https://vimeo.com/489388154)
+- [Clearing search forms with a reusable Reflex](https://vimeo.com/489388154)
 - [Handling admin bulk update action with a new Course Reflex](https://vimeo.com/489388274)
 - [Attaching some custom UX behavior to an element via lifecycle methods](https://vimeo.com/489388436)
 
@@ -28,7 +28,7 @@ This branch shows an example of dynamically rendering partials in a modal via a 
 
 #### notifications
 
-A new notifications feature is added to the app in the branch, and an example of multi-user broadcasted push updates with CableReady is added. [video here.](https://vimeo.com/489407861)
+A new notifications feature is added to the app in the branch, and an example of multi-user broadcasted push updates with CableReady is added. [Video here.](https://vimeo.com/489407861)
 
 #### messages
 
