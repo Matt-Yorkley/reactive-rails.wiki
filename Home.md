@@ -28,7 +28,7 @@ This branch shows an example of dynamically rendering partials in a modal via a 
 
 #### notifications
 
-A new notifications feature is added to the app in the branch, and an example of multi-user broadcasted push updates with CableReady is added.
+A new notifications feature is added to the app in the branch, and an example of multi-user broadcasted push updates with CableReady is added. [video here.](https://vimeo.com/489407861)
 
 #### messages
 
