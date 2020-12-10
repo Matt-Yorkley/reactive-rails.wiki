@@ -4,6 +4,10 @@
 
 This branch contains the example app. Into and overview [video here.](https://vimeo.com/489387716)
 
+#### install-stimulus-reflex
+
+This branch adds Stimulus Reflex to the app. It's 2 commits.
+
 #### reactive-forms
 
 This branch adds various bits of reactive UX to the app:
