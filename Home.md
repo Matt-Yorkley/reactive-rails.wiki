@@ -1,6 +1,6 @@
 ## Branches and TLDR Screencasts
 
-The various feature branches have fairly clear commits, so the top 2-4 commits in each one shows the story of each branch pretty clearly. See screencasts and additional notes below.
+The various feature branches have fairly clear commits, so the top 2-4 commits in each one shows the story of each branch pretty clearly. Screencasts and additional notes below.
 
 #### master
 
