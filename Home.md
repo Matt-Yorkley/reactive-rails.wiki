@@ -30,6 +30,10 @@ This branch shows an example of dynamically rendering partials in a modal via a 
 
 A new notifications feature is added to the app in the branch, and an example of multi-user broadcasted push updates with CableReady is added.
 
+#### messages
+
+In this branch a new feature is added that allows admin users to send direct messages to regular users and allows them to reply. The feature is enhanced with added live-chat functionality using CableReady. No video yet...
+
 
 ## Setup and usage
 
