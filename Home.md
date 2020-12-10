@@ -14,11 +14,11 @@ This branch adds Stimulus Reflex to the app. It's 2 commits.
 
 This branch adds various bits of reactive UX to the app:
 
-- [Adding live search and filter UX to the course page](https://vimeo.com/489387977)
-- [Adding live search and filter UX to the admin pages](https://vimeo.com/489388059)
-- [Clearing search forms with a reusable Reflex](https://vimeo.com/489388154)
-- [Handling admin bulk update action with a new Course Reflex](https://vimeo.com/489388274)
-- [Attaching some custom UX behavior to an element via lifecycle methods](https://vimeo.com/489388436)
+- Adding live search and filter UX to the course page. [Video here.](https://vimeo.com/489387977)
+- Adding live search and filter UX to the admin pages. [Video here.](https://vimeo.com/489388059)
+- Clearing search forms with a reusable Reflex. [Video here.](https://vimeo.com/489388154)
+- Handling admin bulk update action with a new Course Reflex. [Video here.](https://vimeo.com/489388274)
+- Attaching some custom UX behavior to an element via lifecycle methods. [Video here.](https://vimeo.com/489388436)
 
 #### live-validation
 
