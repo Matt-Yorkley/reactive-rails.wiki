@@ -2,7 +2,7 @@
 
 #### master
 
-This branch contains the example app. Into and overview [video here.](https://vimeo.com/489387716)
+This branch contains the example app (before Stimulus Reflex). Intro and overview [video here.](https://vimeo.com/489387716)
 
 #### install-stimulus-reflex
 
