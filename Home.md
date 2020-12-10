@@ -42,7 +42,7 @@ In this branch a new feature is added that allows admin users to send direct mes
 
 #### api
 
-This branch contains a quick refactoring experiment. A namespaced API is added which exposes endpoints for courses, and the repeated business logic in the `Admin::CourseController`, `Api::CourseController` and `CourseReflex` is extracted into a Concern, where it can be defined once and re-used in all three contexts. The post-action rendering is different in each case, so this is left in the respective context.
+This branch contains a quick refactoring experiment. A namespaced API is added which exposes endpoints for courses, and the duplicated business logic in the `Admin::CourseController`, `Api::CourseController` and `CourseReflex` actions is extracted into a Concern, where it can be defined once and re-used in all three contexts. The post-action rendering is different in each case, so this is left in the respective context.
 
 
 ## Setup and usage
