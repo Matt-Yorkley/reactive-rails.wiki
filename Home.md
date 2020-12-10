@@ -1,4 +1,6 @@
-## TLDR Screencasts
+## Branches and TLDR Screencasts
+
+The various feature branches have fairly clear commits, so the top 2-4 commits in each one shows the story of each branch pretty clearly. See screencasts and additional notes below.
 
 #### master
 
@@ -37,6 +39,10 @@ A new notifications feature is added to the app in the branch, and an example of
 #### messages
 
 In this branch a new feature is added that allows admin users to send direct messages to regular users and allows them to reply. The feature is enhanced with added live-chat functionality using CableReady. No video yet...
+
+#### api
+
+This branch contains a quick refactoring experiment. A namespaced API is added which exposes endpoints for courses, and the repeated business logic in the `Admin::CourseController`, `Api::CourseController` and `CourseReflex` is extracted into a Concern, where it can be defined once and re-used in all three contexts. The post-action rendering is different in each case, so this is left in the respective context.
 
 
 ## Setup and usage
